@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 2,
+  "language": "zh",
+  "lastAppliedChapter": 1,
+  "projectionVersion": 1,
+  "migrationWarnings": [
+    "H001:status normalized from \"潜伏\" to \"open\"",
+    "H002:status normalized from \"潜伏\" to \"open\"",
+    "H003:status normalized from \"潜伏\" to \"open\"",
+    "H004:status normalized from \"潜伏\" to \"open\"",
+    "H005:status normalized from \"潜伏\" to \"open\"",
+    "H001:lastAdvancedChapter normalized from \"协议绑定显现，提供弱点红线提示，伴随神经刺痛与后颈烙印，暗示高维控制与未知代价\" to 0",
+    "H002:lastAdvancedChapter normalized from \"赵虎索贿被反杀，执事堂预演钟声响起，考核倒计时2天，需粗盐符破局\" to 0"
+  ]
+}

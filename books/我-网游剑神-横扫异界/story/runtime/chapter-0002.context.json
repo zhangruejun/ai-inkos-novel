@@ -1,0 +1,75 @@
+{
+  "chapter": 2,
+  "selectedContext": [
+    {
+      "source": "story/current_focus.md",
+      "reason": "Current task focus for this chapter.",
+      "excerpt": "（描述接下来 1-3 章最需要优先推进的内容。）"
+    },
+    {
+      "source": "story/audit_drift.md",
+      "reason": "Carry forward audit drift guidance from the previous chapter without polluting hard state facts.",
+      "excerpt": "> 第1章审计发现以下问题，下一章写作时必须避免："
+    },
+    {
+      "source": "story/current_state.md",
+      "reason": "Preserve hard state facts referenced by mustKeep.",
+      "excerpt": "| 字段 | 值 |"
+    },
+    {
+      "source": "story/story_bible.md",
+      "reason": "Preserve canon constraints referenced by mustKeep.",
+      "excerpt": "**武道境**：凡人→高手→宗师→大宗师→武圣→武神（理论极限≈元婴巅峰/化神初期）"
+    },
+    {
+      "source": "story/volume_outline.md",
+      "reason": "Anchor the default planning node for this chapter.",
+      "excerpt": "：展示金手指。系统激活，弹出《剑道天下》全图解析界面，主角利用“地形卡位+弱点标记”反杀杂役，结算气血+15、粗铁剑×1。让读者看到“经验可结算、机制可利用”的爽点预期。"
+    },
+    {
+      "source": "story/chapter_summaries.md#recent_titles",
+      "reason": "Keep recent title history visible to avoid repetitive chapter naming.",
+      "excerpt": "1: 破门索命，剑底见血"
+    },
+    {
+      "source": "story/chapter_summaries.md#recent_mood_type_trail",
+      "reason": "Keep recent mood and chapter-type cadence visible before writing the next chapter.",
+      "excerpt": "1: 冷峻/决断/压抑转沉稳 / 冲突爆发/资源获取/系统初显"
+    },
+    {
+      "source": "story/current_state.md#当前冲突",
+      "reason": "Relevant current-state fact retrieved for the current chapter goal.",
+      "excerpt": "当前冲突 | 考核生存压力 vs 资源匮乏与系统反噬代价；需在冷却期内完成资源筹备与战术规划"
+    },
+    {
+      "source": "story/current_state.md#当前目标",
+      "reason": "Relevant current-state fact retrieved for the current chapter goal.",
+      "excerpt": "当前目标 | 备战两日后的外门考核（购粗盐符/磨剑），摸清协议机制与代价边界"
+    },
+    {
+      "source": "story/current_state.md#主角状态",
+      "reason": "Relevant current-state fact retrieved for the current chapter goal.",
+      "excerpt": "主角状态 | 气血值 ~75/100（凡人初期，战斗消耗后缓慢恢复），凡铁剑×1（耐久下降至~20/100，新增缺口），后颈“观测者协议”烙印（微烫/刺痛），系统冷却剩余约6时辰"
+    },
+    {
+      "source": "story/current_state.md#当前限制",
+      "reason": "Relevant current-state fact retrieved for the current chapter goal.",
+      "excerpt": "当前限制 | 经脉未通，气血恢复极慢；协议冷却中；凡铁剑耐久持续损耗；考核倒计时2天"
+    },
+    {
+      "source": "story/chapter_summaries.md#1",
+      "reason": "Relevant episodic memory retrieved for the current chapter goal.",
+      "excerpt": "破门索命，剑底见血 | 赵虎破门索贿，李长风借协议红线提示反杀夺资；后山猎杀铁甲犀再获灵石内丹；系统冷却中，备战考核 | 气血消耗缓复，剑耐久降，获3灵石/半内丹/钥匙/碎银，协议绑定显代价 | H001推进(绑定显代价)；H002新增(考核倒计时)"
+    },
+    {
+      "source": "story/pending_hooks.md#H001",
+      "reason": "Carry forward unresolved hooks that match the chapter focus.",
+      "excerpt": "系统真相 | open | 185 | slow-burn | 初始提示“观测者协议已绑定”，实为高维控制协议"
+    },
+    {
+      "source": "story/pending_hooks.md#H002",
+      "reason": "Carry forward unresolved hooks that match the chapter focus.",
+      "excerpt": "考核生存 | open | 3 | 外门考核为近期核心压力源，首轮负重跑需资源支撑"
+    }
+  ]
+}

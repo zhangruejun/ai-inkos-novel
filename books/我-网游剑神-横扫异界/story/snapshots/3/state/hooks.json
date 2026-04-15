@@ -1,0 +1,33 @@
+{
+  "hooks": [
+    {
+      "hookId": "H001",
+      "startChapter": 1,
+      "type": "系统真相",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "185",
+      "payoffTiming": "slow-burn",
+      "notes": "协议非无偿，代价与高维干涉深度绑定，剑冢为关键测试场"
+    },
+    {
+      "hookId": "H002",
+      "startChapter": 1,
+      "type": "考核生存",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "3",
+      "payoffTiming": "near-term",
+      "notes": "考核倒计时46时辰，物资与战术准备完毕，即将实战检验"
+    },
+    {
+      "hookId": "H003",
+      "startChapter": 3,
+      "type": "剑冢夺剑",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "6",
+      "notes": "需先过考核拿腰牌，再潜入剑冢，面临剑气反噬与高维干涉双重风险"
+    }
+  ]
+}

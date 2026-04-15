@@ -1,0 +1,103 @@
+{"level":"warn","tag":"scheduler","message":"我-网游剑神-横扫异界 audit failed (1/2), will retry","timestamp":"2026-04-15T12:55:56.510Z","ctx":{}}
+{"level":"warn","tag":"scheduler","message":"我-网游剑神-横扫异界 retrying in 30000ms","timestamp":"2026-04-15T12:55:56.510Z","ctx":{}}
+{"level":"warn","tag":"scheduler","message":"我-网游剑神-横扫异界 audit failed (2/2), will retry","timestamp":"2026-04-15T12:56:26.512Z","ctx":{}}
+{"level":"info","tag":"inkos","message":"阶段：准备章节输入","timestamp":"2026-04-15T14:01:29.295Z"}
+{"level":"info","tag":"inkos","message":"阶段：撰写章节草稿","timestamp":"2026-04-15T14:01:29.313Z"}
+{"level":"info","tag":"writer","message":"阶段 1：创作正文（第3章）","timestamp":"2026-04-15T14:01:29.318Z","ctx":{}}
+{"level":"info","tag":"inkos","message":"streaming 30s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:01:59.319Z"}
+{"level":"info","tag":"inkos","message":"streaming 60s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:02:29.320Z"}
+{"level":"info","tag":"inkos","message":"streaming 90s, 946 chars (631 CJK)","timestamp":"2026-04-15T14:02:59.321Z"}
+{"level":"info","tag":"writer","message":"阶段 2：状态结算（第3章，2308字）","timestamp":"2026-04-15T14:03:25.297Z","ctx":{}}
+{"level":"info","tag":"writer","message":"阶段 2a：提取第3章事实","timestamp":"2026-04-15T14:03:25.298Z","ctx":{}}
+{"level":"info","tag":"inkos","message":"streaming 30s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:03:55.299Z"}
+{"level":"info","tag":"inkos","message":"streaming 60s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:04:25.299Z"}
+{"level":"info","tag":"inkos","message":"streaming 90s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:04:55.299Z"}
+{"level":"info","tag":"inkos","message":"streaming 120s, 1875 chars (1362 CJK)","timestamp":"2026-04-15T14:05:25.299Z"}
+{"level":"info","tag":"writer","message":"阶段 2b：把观察结果回写到真相文件","timestamp":"2026-04-15T14:05:25.616Z","ctx":{}}
+{"level":"info","tag":"inkos","message":"streaming 30s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:05:55.617Z"}
+{"level":"info","tag":"inkos","message":"streaming 60s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:06:25.616Z"}
+{"level":"info","tag":"inkos","message":"streaming 90s, 2324 chars (858 CJK)","timestamp":"2026-04-15T14:06:55.617Z"}
+{"level":"warn","tag":"writer","message":"后写校验：第3章 0 个错误，1 个警告","timestamp":"2026-04-15T14:07:06.033Z","ctx":{}}
+{"level":"warn","tag":"writer","message":"[warning] 转折词密度: 转折/惊讶标记词共2次（上限1次/2358字），明细：\"忽然\"×2","timestamp":"2026-04-15T14:07:06.033Z","ctx":{}}
+{"level":"info","tag":"inkos","message":"streaming 30s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:07:36.035Z"}
+{"level":"info","tag":"inkos","message":"streaming 60s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:08:06.035Z"}
+{"level":"info","tag":"inkos","message":"streaming 90s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:08:36.035Z"}
+{"level":"info","tag":"inkos","message":"streaming 120s, 472 chars (426 CJK)","timestamp":"2026-04-15T14:09:06.036Z"}
+{"level":"info","tag":"inkos","message":"streaming 150s, 2743 chars (2421 CJK)","timestamp":"2026-04-15T14:09:36.035Z"}
+{"level":"info","tag":"inkos","message":"审计前字数归一化：第3章 2308 -> 3194","timestamp":"2026-04-15T14:09:42.461Z"}
+{"level":"info","tag":"inkos","message":"阶段：审计草稿","timestamp":"2026-04-15T14:09:42.461Z"}
+{"level":"info","tag":"inkos","message":"streaming 30s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:10:12.465Z"}
+{"level":"info","tag":"inkos","message":"streaming 60s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:10:42.465Z"}
+{"level":"info","tag":"inkos","message":"阶段：自动修复关键问题","timestamp":"2026-04-15T14:11:10.258Z"}
+{"level":"info","tag":"inkos","message":"streaming 30s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:11:40.261Z"}
+{"level":"info","tag":"inkos","message":"streaming 60s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:12:10.261Z"}
+{"level":"info","tag":"inkos","message":"streaming 90s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:12:40.262Z"}
+{"level":"info","tag":"inkos","message":"streaming 120s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:13:10.263Z"}
+{"level":"info","tag":"inkos","message":"streaming 150s, 568 chars (354 CJK)","timestamp":"2026-04-15T14:13:40.263Z"}
+{"level":"info","tag":"inkos","message":"streaming 180s, 3075 chars (2078 CJK)","timestamp":"2026-04-15T14:14:10.263Z"}
+{"level":"info","tag":"inkos","message":"streaming 30s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:14:57.564Z"}
+{"level":"info","tag":"inkos","message":"streaming 60s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:15:27.565Z"}
+{"level":"info","tag":"inkos","message":"streaming 90s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:15:57.565Z"}
+{"level":"info","tag":"inkos","message":"streaming 120s, 452 chars (183 CJK)","timestamp":"2026-04-15T14:16:27.565Z"}
+{"level":"info","tag":"inkos","message":"阶段：落盘最终章节","timestamp":"2026-04-15T14:16:45.402Z"}
+{"level":"info","tag":"inkos","message":"阶段：生成最终真相文件","timestamp":"2026-04-15T14:16:45.402Z"}
+{"level":"info","tag":"inkos","message":"streaming 30s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:17:15.413Z"}
+{"level":"info","tag":"inkos","message":"streaming 60s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:17:45.413Z"}
+{"level":"info","tag":"inkos","message":"streaming 90s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:18:15.413Z"}
+{"level":"info","tag":"inkos","message":"streaming 120s, 1705 chars (1462 CJK)","timestamp":"2026-04-15T14:18:45.413Z"}
+{"level":"info","tag":"inkos","message":"streaming 150s, 4123 chars (3239 CJK)","timestamp":"2026-04-15T14:19:15.414Z"}
+{"level":"info","tag":"inkos","message":"streaming 180s, 6835 chars (4566 CJK)","timestamp":"2026-04-15T14:19:45.414Z"}
+{"level":"info","tag":"inkos","message":"阶段：校验真相文件变更","timestamp":"2026-04-15T14:19:50.867Z"}
+{"level":"info","tag":"inkos","message":"streaming 30s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:20:20.868Z"}
+{"level":"info","tag":"inkos","message":"streaming 60s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:20:50.868Z"}
+{"level":"info","tag":"inkos","message":"阶段：同步记忆索引","timestamp":"2026-04-15T14:20:52.485Z"}
+{"level":"info","tag":"inkos","message":"阶段：更新章节索引与快照","timestamp":"2026-04-15T14:20:52.792Z"}
+{"level":"warn","tag":"scheduler","message":"我-网游剑神-横扫异界 audit failed (1/2), will retry","timestamp":"2026-04-15T14:20:54.167Z","ctx":{}}
+{"level":"warn","tag":"scheduler","message":"我-网游剑神-横扫异界 retrying in 30000ms","timestamp":"2026-04-15T14:20:54.168Z","ctx":{}}
+{"level":"info","tag":"inkos","message":"阶段：准备章节输入","timestamp":"2026-04-15T14:21:24.173Z"}
+{"level":"info","tag":"inkos","message":"阶段：撰写章节草稿","timestamp":"2026-04-15T14:21:24.192Z"}
+{"level":"info","tag":"writer","message":"阶段 1：创作正文（第4章）","timestamp":"2026-04-15T14:21:24.196Z","ctx":{}}
+{"level":"info","tag":"inkos","message":"streaming 30s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:21:54.197Z"}
+{"level":"info","tag":"inkos","message":"streaming 60s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:22:24.197Z"}
+{"level":"info","tag":"inkos","message":"streaming 90s, 402 chars (213 CJK)","timestamp":"2026-04-15T14:22:54.198Z"}
+{"level":"info","tag":"inkos","message":"streaming 120s, 2693 chars (2083 CJK)","timestamp":"2026-04-15T14:23:24.198Z"}
+{"level":"info","tag":"writer","message":"阶段 2：状态结算（第4章，2338字）","timestamp":"2026-04-15T14:23:28.231Z","ctx":{}}
+{"level":"info","tag":"writer","message":"阶段 2a：提取第4章事实","timestamp":"2026-04-15T14:23:28.231Z","ctx":{}}
+{"level":"info","tag":"inkos","message":"streaming 30s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:23:58.233Z"}
+{"level":"info","tag":"inkos","message":"streaming 60s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:24:28.234Z"}
+{"level":"info","tag":"inkos","message":"streaming 90s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:24:58.234Z"}
+{"level":"info","tag":"inkos","message":"streaming 120s, 1515 chars (1052 CJK)","timestamp":"2026-04-15T14:25:28.234Z"}
+{"level":"info","tag":"writer","message":"阶段 2b：把观察结果回写到真相文件","timestamp":"2026-04-15T14:25:33.822Z","ctx":{}}
+{"level":"info","tag":"inkos","message":"streaming 30s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:26:03.822Z"}
+{"level":"info","tag":"inkos","message":"streaming 60s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:26:33.822Z"}
+{"level":"info","tag":"inkos","message":"streaming 90s, 2481 chars (767 CJK)","timestamp":"2026-04-15T14:27:03.823Z"}
+{"level":"info","tag":"inkos","message":"streaming 30s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:27:46.543Z"}
+{"level":"info","tag":"inkos","message":"streaming 60s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:28:16.543Z"}
+{"level":"info","tag":"inkos","message":"streaming 90s, 843 chars (736 CJK)","timestamp":"2026-04-15T14:28:46.543Z"}
+{"level":"info","tag":"inkos","message":"审计前字数归一化：第4章 2338 -> 2880","timestamp":"2026-04-15T14:29:14.121Z"}
+{"level":"info","tag":"inkos","message":"阶段：审计草稿","timestamp":"2026-04-15T14:29:14.122Z"}
+{"level":"info","tag":"inkos","message":"streaming 30s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:29:44.125Z"}
+{"level":"info","tag":"inkos","message":"streaming 60s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:30:14.126Z"}
+{"level":"info","tag":"inkos","message":"streaming 90s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:30:44.126Z"}
+{"level":"info","tag":"inkos","message":"streaming 120s, 615 chars (288 CJK)","timestamp":"2026-04-15T14:31:14.126Z"}
+{"level":"info","tag":"inkos","message":"阶段：落盘最终章节","timestamp":"2026-04-15T14:31:21.747Z"}
+{"level":"info","tag":"inkos","message":"阶段：生成最终真相文件","timestamp":"2026-04-15T14:31:21.747Z"}
+{"level":"info","tag":"inkos","message":"streaming 30s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:31:51.756Z"}
+{"level":"info","tag":"inkos","message":"streaming 60s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:32:21.757Z"}
+{"level":"info","tag":"inkos","message":"streaming 90s, 1207 chars (999 CJK)","timestamp":"2026-04-15T14:32:51.759Z"}
+{"level":"info","tag":"inkos","message":"streaming 120s, 3624 chars (2803 CJK)","timestamp":"2026-04-15T14:33:21.759Z"}
+{"level":"info","tag":"inkos","message":"streaming 150s, 6309 chars (3990 CJK)","timestamp":"2026-04-15T14:33:51.761Z"}
+{"level":"info","tag":"inkos","message":"阶段：校验真相文件变更","timestamp":"2026-04-15T14:34:11.400Z"}
+{"level":"info","tag":"inkos","message":"streaming 30s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:34:41.401Z"}
+{"level":"info","tag":"inkos","message":"阶段：同步记忆索引","timestamp":"2026-04-15T14:35:01.309Z"}
+{"level":"info","tag":"inkos","message":"阶段：更新章节索引与快照","timestamp":"2026-04-15T14:35:01.729Z"}
+{"level":"info","tag":"inkos","message":"阶段：准备章节输入","timestamp":"2026-04-15T14:50:03.683Z"}
+{"level":"info","tag":"inkos","message":"阶段：撰写章节草稿","timestamp":"2026-04-15T14:50:03.701Z"}
+{"level":"info","tag":"writer","message":"阶段 1：创作正文（第5章）","timestamp":"2026-04-15T14:50:03.704Z","ctx":{}}
+{"level":"info","tag":"inkos","message":"streaming 30s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:50:33.705Z"}
+{"level":"info","tag":"inkos","message":"streaming 60s, 433 chars (247 CJK)","timestamp":"2026-04-15T14:51:03.706Z"}
+{"level":"info","tag":"inkos","message":"streaming 90s, 2674 chars (2053 CJK)","timestamp":"2026-04-15T14:51:33.706Z"}
+{"level":"info","tag":"writer","message":"阶段 2：状态结算（第5章，2301字）","timestamp":"2026-04-15T14:51:38.439Z","ctx":{}}
+{"level":"info","tag":"writer","message":"阶段 2a：提取第5章事实","timestamp":"2026-04-15T14:51:38.439Z","ctx":{}}
+{"level":"info","tag":"inkos","message":"streaming 30s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:52:08.440Z"}
+{"level":"info","tag":"inkos","message":"streaming 60s, 0 chars (0 CJK)","timestamp":"2026-04-15T14:52:38.441Z"}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "language": "zh",
+  "lastAppliedChapter": 3,
+  "projectionVersion": 1,
+  "migrationWarnings": [
+    "H001:status normalized from \"潜伏\" to \"open\"",
+    "H002:status normalized from \"潜伏\" to \"open\"",
+    "H003:status normalized from \"潜伏\" to \"open\"",
+    "H004:status normalized from \"潜伏\" to \"open\"",
+    "H005:status normalized from \"潜伏\" to \"open\"",
+    "H001:lastAdvancedChapter normalized from \"协议绑定显现，提供弱点红线提示，伴随神经刺痛与后颈烙印，暗示高维控制与未知代价\" to 0",
+    "H002:lastAdvancedChapter normalized from \"赵虎索贿被反杀，执事堂预演钟声响起，考核倒计时2天，需粗盐符破局\" to 0",
+    "H001:lastAdvancedChapter normalized from \"次级权限解锁，调用高阶地图触发后颈刺痛与“运算延迟”，主角察觉“隐性额度消耗”与“高维观测”意图\" to 0",
+    "H002:lastAdvancedChapter normalized from \"系统提前加载“外门考核区·前置地形”，标记30里负重跑路线及落石/泥沼/暗流风险，倒计时47时辰\" to 0",
+    "H001:lastAdvancedChapter normalized from \"协议调用触发神经灼伤警告；剑冢区域检测到高维干涉源与底层权限协议，代价上浮至未知阈值\" to 0",
+    "H002:lastAdvancedChapter normalized from \"采购粗盐符/止血散/辟谷丹落地；路线推演7遍，肌肉记忆与协议导航结合，首轮出局风险压至最低\" to 0",
+    "H003:lastAdvancedChapter normalized from \"发现青玉残图，锁定断龙涧裂隙入口；确立借先天剑胚外力冲刷经脉冲击宗师境的三日计划\" to 0"
+  ]
+}

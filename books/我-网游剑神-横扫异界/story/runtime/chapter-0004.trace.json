@@ -1,0 +1,40 @@
+{
+  "chapter": 4,
+  "plannerInputs": [
+    "E:\\inkosBook\\books\\我-网游剑神-横扫异界\\story\\author_intent.md",
+    "E:\\inkosBook\\books\\我-网游剑神-横扫异界\\story\\current_focus.md",
+    "E:\\inkosBook\\books\\我-网游剑神-横扫异界\\story\\story_bible.md",
+    "E:\\inkosBook\\books\\我-网游剑神-横扫异界\\story\\volume_outline.md",
+    "E:\\inkosBook\\books\\我-网游剑神-横扫异界\\story\\chapter_summaries.md",
+    "E:\\inkosBook\\books\\我-网游剑神-横扫异界\\story\\book_rules.md",
+    "E:\\inkosBook\\books\\我-网游剑神-横扫异界\\story\\current_state.md",
+    "E:\\inkosBook\\books\\我-网游剑神-横扫异界\\story\\pending_hooks.md",
+    "E:\\inkosBook\\books\\我-网游剑神-横扫异界\\story\\memory.db"
+  ],
+  "composerInputs": [
+    "E:\\inkosBook\\books\\我-网游剑神-横扫异界\\story\\runtime\\chapter-0004.intent.md"
+  ],
+  "selectedSources": [
+    "story/current_focus.md",
+    "story/audit_drift.md",
+    "story/current_state.md",
+    "story/story_bible.md",
+    "story/volume_outline.md",
+    "story/chapter_summaries.md#recent_titles",
+    "story/chapter_summaries.md#recent_mood_type_trail",
+    "story/chapters#recent_endings",
+    "runtime/hook_debt#H001",
+    "runtime/hook_debt#H002",
+    "story/current_state.md#当前冲突",
+    "story/current_state.md#当前目标",
+    "story/current_state.md#主角状态",
+    "story/current_state.md#当前限制",
+    "story/chapter_summaries.md#1",
+    "story/chapter_summaries.md#2",
+    "story/chapter_summaries.md#3",
+    "story/pending_hooks.md#H003",
+    "story/pending_hooks.md#H001",
+    "story/pending_hooks.md#H002"
+  ],
+  "notes": []
+}

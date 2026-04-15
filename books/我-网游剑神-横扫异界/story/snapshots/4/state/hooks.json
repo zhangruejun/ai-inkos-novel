@@ -1,0 +1,34 @@
+{
+  "hooks": [
+    {
+      "hookId": "H001",
+      "startChapter": 1,
+      "type": "系统真相",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "185",
+      "payoffTiming": "slow-burn",
+      "notes": "代价机制从隐性警告转为显性生理限制，与气血临界状态深度绑定"
+    },
+    {
+      "hookId": "H002",
+      "startChapter": 1,
+      "type": "考核生存",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "3",
+      "payoffTiming": "near-term",
+      "notes": "冲突从“筹备”转入“静养蓄力”，实战检验进入最后窗口期"
+    },
+    {
+      "hookId": "H003",
+      "startChapter": 3,
+      "type": "剑冢夺剑",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "6",
+      "payoffTiming": "mid-arc",
+      "notes": "计划逻辑闭环：考核夺牌→混乱掩护→裂隙潜入，风险与收益明确"
+    }
+  ]
+}

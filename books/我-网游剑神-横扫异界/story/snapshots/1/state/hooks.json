@@ -1,0 +1,23 @@
+{
+  "hooks": [
+    {
+      "hookId": "H001",
+      "startChapter": 1,
+      "type": "系统真相",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "185",
+      "payoffTiming": "slow-burn",
+      "notes": "初始提示“观测者协议已绑定”，实为高维控制协议"
+    },
+    {
+      "hookId": "H002",
+      "startChapter": 1,
+      "type": "考核生存",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "3",
+      "notes": "外门考核为近期核心压力源，首轮负重跑需资源支撑"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "hooks": [
+    {
+      "hookId": "H001",
+      "startChapter": 1,
+      "type": "系统真相",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "185",
+      "payoffTiming": "slow-burn",
+      "notes": "协议非无偿外挂，调用伴随神经负荷与未知额度扣除"
+    },
+    {
+      "hookId": "H002",
+      "startChapter": 1,
+      "type": "考核生存",
+      "status": "open",
+      "lastAdvancedChapter": 0,
+      "expectedPayoff": "3",
+      "payoffTiming": "near-term",
+      "notes": "地形预解析大幅降低首轮脱力/出局风险，需采购粗盐符/止血散落地"
+    }
+  ]
+}
